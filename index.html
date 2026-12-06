@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Moja pierwsza strona</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Cześć, tu Denis!</h1>
+  <p>To jest moja pierwsza strona internetowa.</p>
+
+  <button id="przycisk">Kliknij mnie</button>
+  <p id="wynik"></p>
+
+  <script>
+    // Licznik kliknięć
+    let licznik = 0;
+
+    const przycisk = document.getElementById("przycisk");
+    const wynik = document.getElementById("wynik");
+
+    przycisk.addEventListener("click", function () {
+      licznik = licznik + 1;
+      wynik.textContent = "Kliknięto " + licznik + " razy!";
+    });
+  </script>
+</body>
+</html>

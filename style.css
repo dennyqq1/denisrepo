@@ -1,0 +1,39 @@
+/* Style dla całej strony */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f4f8;
+  color: #1f2937;
+  text-align: center;
+  margin: 0;
+  padding: 60px 20px;
+}
+
+h1 {
+  color: #2563eb;
+  font-size: 2.5rem;
+}
+
+p {
+  font-size: 1.2rem;
+}
+
+/* Przycisk */
+button {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 28px;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #1d4ed8;
+}
+
+/* Napis z wynikiem kliknięć */
+#wynik {
+  font-weight: bold;
+  color: #059669;
+}
